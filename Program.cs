@@ -113,7 +113,19 @@ namespace Elagazasok
                 Console.WriteLine("Nem találtad ki");
             }
 
-           
+            //Hetedik feladat
+            Console.WriteLine("Hetedik feladat");
+            Console.Write("Adjon meg egy számot:");
+            int parpart = int.Parse(Console.ReadLine());
+
+            if (parpart % 2 == 0 && parpart > 0)
+            {
+                Console.WriteLine("A szám páros is és pozitív is.");
+            }
+            else
+            {
+                Console.WriteLine("Nem páros vagy nem pozitív.");
+            }
 
 
 
