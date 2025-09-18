@@ -133,19 +133,34 @@ namespace Elagazasok
 
             Console.WriteLine("Nyolcadik feladat");
             Console.Write("Adjon meg egy karaktert: ");
-            object karakter =(Console.ReadLine());
-            if (karakter is string) 
+            char karakter = char.Parse(Console.ReadLine());
+            if (char.IsLetter(karakter)) 
             {
                 Console.WriteLine("Ez egy betű");
             }
             else
-            {
+            {   
                 Console.WriteLine("Ez egy szám");
             }
 
-            
+            //Kilencedik feladat
+            Console.WriteLine("Hetedik feladat:");
+            Console.Write("Adja meg a jelszót: ");
 
-            
+            var jelszo = "titok123";
+            var kertjelszo = Console.ReadLine();
+
+            if (kertjelszo == jelszo)
+            {
+                Console.WriteLine("Belépés engedélyezve");
+            }
+            else
+            {
+                Console.WriteLine("Belépés megtagadva");
+            }
+
+
+
 
 
 
