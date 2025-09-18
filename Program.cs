@@ -159,7 +159,27 @@ namespace Elagazasok
                 Console.WriteLine("Belépés megtagadva");
             }
 
+            //Tizedik feladat
+            Console.WriteLine("Tizedik feladat");
+            Console.Write("Adja meg az első számot: ");
+            int szam_1 = int.Parse(Console.ReadLine());
+            Console.Write("Adja meg az második számot: ");
+            int szam_2 = int.Parse(Console.ReadLine());
+            Console.Write("Adja meg az harmadik számot: ");
+            int szam_3 = int.Parse(Console.ReadLine());
 
+            if (szam_1 > szam_2 && szam_1 > szam_3) 
+            {
+                Console.WriteLine($"{szam_1} a legnagyobb");
+            }
+
+            else if (szam_2 > szam_1 && szam_2 > szam_3){
+                Console.WriteLine($"{szam_2} a legnagyobb");
+            }
+            else
+            {
+                Console.WriteLine($"{szam_3} a legnagyobb");
+            }
 
 
 
