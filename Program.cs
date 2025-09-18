@@ -99,8 +99,24 @@ namespace Elagazasok
                 Console.WriteLine("Elégtelen");
             }
 
+            //Hatodik feladat
+            Console.Write("Hatodik feladat");
+            Console.WriteLine();
+            int megadott = 2;
+            int talalos =int.Parse(Console.ReadLine());
+            if (talalos == megadott)
+            {
+                Console.WriteLine("Kitaláltad");
+            }
+            else
+            {
+                Console.WriteLine("Nem találtad ki");
+            }
 
-            
+           
+
+
+
 
 
         }
