@@ -10,6 +10,20 @@ namespace Elagazasok
     {
         static void Main(string[] args)
         {
+            //Első feladat
+
+            Console.Write("Adjon meg egy számot: ");
+            int szam = int.Parse(Console.ReadLine());
+
+            if (szam % 2 == 0)
+            {
+                Console.WriteLine("A szám páros");
+            }
+            else
+            {
+                Console.WriteLine("A szám páratlan");
+            }
+            
         }
     }
 }
