@@ -63,6 +63,20 @@ namespace Elagazasok
             {
                 Console.WriteLine("Ősz");
             }
+
+            //Negyedik feladat
+            Console.WriteLine("Negyedik feladat:");
+            Console.Write("Adjon meg egy életkort: ");
+            int eletkor = int.Parse(Console.ReadLine());
+
+            if (eletkor < 18) {
+                Console.WriteLine("Nem szavazhat");
+            }
+            else
+            {
+                Console.WriteLine("Szavazhat");
+            }
+
         }
     }
 }
