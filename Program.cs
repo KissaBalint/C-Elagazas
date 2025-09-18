@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -126,6 +127,25 @@ namespace Elagazasok
             {
                 Console.WriteLine("Nem páros vagy nem pozitív.");
             }
+
+
+            //Nyolcadik feladat
+
+            Console.WriteLine("Nyolcadik feladat");
+            Console.Write("Adjon meg egy karaktert: ");
+            object karakter =(Console.ReadLine());
+            if (karakter is string) 
+            {
+                Console.WriteLine("Ez egy betű");
+            }
+            else
+            {
+                Console.WriteLine("Ez egy szám");
+            }
+
+            
+
+            
 
 
 
