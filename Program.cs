@@ -77,6 +77,32 @@ namespace Elagazasok
                 Console.WriteLine("Szavazhat");
             }
 
+            //Ötödik feladat
+            Console.WriteLine("Ötödik feladat:");
+            Console.Write("Adjon meg egy jegyet (1-5): ");
+            int jegy = int.Parse(Console.ReadLine());
+
+            if (jegy == 5)
+            {
+                Console.WriteLine("Jeles");
+            }
+            else if (jegy == 4) 
+            {
+                Console.WriteLine("Jó");
+            }
+            else if (jegy == 3) 
+            {
+                Console.WriteLine("Elégséges");
+            }
+            else
+            {
+                Console.WriteLine("Elégtelen");
+            }
+
+
+            
+
+
         }
     }
 }
