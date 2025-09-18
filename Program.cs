@@ -12,7 +12,7 @@ namespace Elagazasok
         static void Main(string[] args)
         {
             //Első feladat
-            Console.WriteLine("Első feladat:");
+            Console.WriteLine("Első feladat");
             Console.Write("Adjon meg egy számot: ");
             int szam = int.Parse(Console.ReadLine());
 
@@ -25,8 +25,10 @@ namespace Elagazasok
                 Console.WriteLine("A szám páratlan");
             }
 
+            Console.WriteLine("--------------------------------------");
+
             //Második feladat
-            Console.WriteLine("Második feladat:");
+            Console.WriteLine("Második feladat");
             Console.Write("Adjon meg egy számot: ");
             int szam1 = int.Parse(Console.ReadLine());
 
@@ -44,8 +46,10 @@ namespace Elagazasok
                 Console.WriteLine("A szám nulla");
             }
 
+            Console.WriteLine("--------------------------------------");
+
             //Harmadik feladat
-            Console.WriteLine("Harmadik feladat:");
+            Console.WriteLine("Harmadik feladat");
             Console.Write("Adja meg egy hónap számát: "); 
             int honap = int.Parse(Console.ReadLine());
 
@@ -65,8 +69,10 @@ namespace Elagazasok
                 Console.WriteLine("Ősz");
             }
 
+            Console.WriteLine("--------------------------------------");
+
             //Negyedik feladat
-            Console.WriteLine("Negyedik feladat:");
+            Console.WriteLine("Negyedik feladat");
             Console.Write("Adjon meg egy életkort: ");
             int eletkor = int.Parse(Console.ReadLine());
 
@@ -78,8 +84,10 @@ namespace Elagazasok
                 Console.WriteLine("Szavazhat");
             }
 
+            Console.WriteLine("--------------------------------------");
+
             //Ötödik feladat
-            Console.WriteLine("Ötödik feladat:");
+            Console.WriteLine("Ötödik feladat");
             Console.Write("Adjon meg egy jegyet (1-5): ");
             int jegy = int.Parse(Console.ReadLine());
 
@@ -100,9 +108,11 @@ namespace Elagazasok
                 Console.WriteLine("Elégtelen");
             }
 
+            Console.WriteLine("--------------------------------------");
+
             //Hatodik feladat
-            Console.Write("Hatodik feladat");
-            Console.WriteLine();
+            Console.WriteLine("Hatodik feladat");
+            Console.Write("Adjon meg egy számot: ");
             int megadott = 2;
             int talalos =int.Parse(Console.ReadLine());
             if (talalos == megadott)
@@ -113,6 +123,8 @@ namespace Elagazasok
             {
                 Console.WriteLine("Nem találtad ki");
             }
+
+            Console.WriteLine("--------------------------------------");
 
             //Hetedik feladat
             Console.WriteLine("Hetedik feladat");
@@ -128,6 +140,7 @@ namespace Elagazasok
                 Console.WriteLine("Nem páros vagy nem pozitív.");
             }
 
+            Console.WriteLine("--------------------------------------");
 
             //Nyolcadik feladat
 
@@ -143,8 +156,10 @@ namespace Elagazasok
                 Console.WriteLine("Ez egy szám");
             }
 
+            Console.WriteLine("--------------------------------------");
+
             //Kilencedik feladat
-            Console.WriteLine("Hetedik feladat:");
+            Console.WriteLine("Hetedik feladat");
             Console.Write("Adja meg a jelszót: ");
 
             var jelszo = "titok123";
@@ -158,6 +173,8 @@ namespace Elagazasok
             {
                 Console.WriteLine("Belépés megtagadva");
             }
+
+            Console.WriteLine("--------------------------------------");
 
             //Tizedik feladat
             Console.WriteLine("Tizedik feladat");
