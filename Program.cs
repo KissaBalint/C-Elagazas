@@ -43,7 +43,26 @@ namespace Elagazasok
                 Console.WriteLine("A szám nulla");
             }
 
-                    
+            //Harmadik feladat
+            Console.WriteLine("Harmadik feladat:");
+            Console.Write("Adja meg egy hónap számát: "); 
+            int honap = int.Parse(Console.ReadLine());
+
+            if (honap == 12 || honap == 1 || honap == 2)
+            {
+                Console.WriteLine("Tél");
+            }
+            else if (honap == 3 || honap == 4 || honap == 5)
+            {
+                Console.WriteLine("Tavasz");
+            }
+            else if (honap == 6 || honap == 7 || honap == 8) {
+                Console.WriteLine("Nyár");
+            }
+            else
+            {
+                Console.WriteLine("Ősz");
+            }
         }
     }
 }
